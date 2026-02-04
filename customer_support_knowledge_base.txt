@@ -1,0 +1,19 @@
+Account
+How do I reset my password?
+To reset your password, go to the Sign In page and click "Forgot password". Enter the email associated with your account; we'll send a secure reset link that expires in 1 hour. If you do not receive the email, check your spam folder or contact support with your account email and approximate signup date.
+---
+Export
+App crashes when exporting PDF
+If the app crashes when exporting to PDF, try clearing your browser cache and retrying. Ensure you are using the latest browser version. If the issue persists, send us the affected report name and a screenshot or console logs. Engineering may need to investigate server-side rendering for complex reports.
+---
+Billing
+I was charged twice
+We're sorry for the duplicate charge. Please provide the transaction IDs and the date of the charges. Once verified, we will issue a refund for the duplicate charge within 3-5 business days. For immediate assistance, escalate to Billing team with the customer's account ID and charge details.
+---
+Feature
+Can you add dark mode?
+Thank you for the suggestion. We track feature requests in our product backlog. Please share details about the expected behavior and priorities; we will pass this to Product for review. If you need a workaround, we can supply a custom CSS snippet for supported browsers.
+---
+API
+API returns 504 Gateway Timeout during integration
+A 504 typically means the request timed out on our end or the upstream service. First, verify your request payload and retry with exponential backoff. Check our status page for ongoing incidents. If the problem continues, provide a sample request, timestamp, and request ID so our engineering team can trace and investigate.

@@ -1,0 +1,200 @@
+email_text = """Subject: unresolved issue with billing
+Dear Support Team,
+I have been experiencing issues again with my latest bill. The amount charged does not match the services I used. Please assist me in resolving this matter as soon as possible.
+This has happened before but was not fully resolved.
+Best regards,
+John Doe
+"""     
+
+Topic: Billing 
+
+Urgency: Medium
+
+Draft Reply: Subject: Re: Unresolved issue with billing
+
+Dear John Doe,
+
+Thank you for reaching out regarding your recent billing statement. We understand your frustration 
+about the discrepancy in charges.
+
+I've reviewed your account and see that there appears to be a duplicate charge on your latest bill. To expedite this resolution, please provide the following information when contacting our Billing 
+team:
+
+* **Your Account ID**
+* **The specific details of the duplicated charge(s)** (e.g., date, service used, amount charged). 
+
+Our Billing team will be happy to investigate and issue a refund for the duplicate charges within 3-5 business days.
+
+We apologize for any inconvenience this has caused you. Please don't hesitate to contact us again if you have any further questions.
+
+
+Sincerely,
+[Your Name]
+Customer Support Assistant
+
+Auto Reply Status: N/A
+Human Agent Status: Escalated to human agent with draft: Subject: Re: Unresolved issue with billing
+Dear John Doe,
+
+Thank you for reaching out regarding your recent billing statement. We understand your frustration 
+about the discrepancy in charges.
+
+I've reviewed your account and see that there appears to be a duplicate charge on your latest bill. To expedite this resolution, please provide the following information when contacting our Billing 
+team:
+
+* **Your Account ID**
+* **The specific details of the duplicated charge(s)** (e.g., date, service used, amount charged). 
+
+Our Billing team will be happy to investigate and issue a refund for the duplicate charges within 3-5 business days.
+
+We apologize for any inconvenience this has caused you. Please don't hesitate to contact us again if you have any further questions.
+
+
+Sincerely,
+[Your Name]
+Customer Support Assistant
+
+Follow-up Email: N/A
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+
+email_text = """Subject: Technical - API Issue
+Dear Support Team,
+ Our API integration fails intermittently with 504 errors.
+Best regards,
+abc
+"""  
+
+Topic: Technical 
+
+Urgency: Medium
+
+Draft Reply: Subject: Re: Technical - API Issue
+
+Dear abc,
+
+Thank you for contacting our support team regarding the intermittent API integration issues. We understand that receiving 504 errors can be frustrating.
+
+We've looked into this issue and found it often stems from network-related delays or transient issues on the server side. While we strive for consistent connectivity, these situations can sometimes 
+lead to timeouts during API interactions.
+
+Here are a few steps you can try:
+
+* **Verify your API request:** Carefully review your API request payload and ensure everything is correctly formatted and structured (including timestamps and parameters).
+* **Retry with exponential backoff:** If the initial attempt fails, we suggest retrying after a short delay using an exponentially increasing interval.
+* **Check the status page:** Visit our Status Page [link to status page] for any potential server-side issues impacting API connectivity.
+
+
+We're committed to providing seamless API integration. For further assistance, please provide the following details:
+
+* **Specific API call and timestamp:**  Could you share a sample of your API request (including any relevant parameters) along with when the error occurred?
+* **Error message or code:** If possible, please include any additional error messages or code snippets that may help us identify the specific issue.
+
+
+We're happy to continue working with you to resolve this. Feel free to reach out if you have further questions.
+
+Best regards,
+
+[Your Name]
+Customer Support Assistant
+
+Auto Reply Status: N/A
+Human Agent Status: Escalated to human agent with draft: Subject: Re: Technical - API Issue        
+
+Dear abc,
+
+Thank you for contacting our support team regarding the intermittent API integration issues. We understand that receiving 504 errors can be frustrating.
+
+We've looked into this issue and found it often stems from network-related delays or transient issues on the server side. While we strive for consistent connectivity, these situations can sometimes 
+lead to timeouts during API interactions.
+
+Here are a few steps you can try:
+
+* **Verify your API request:** Carefully review your API request payload and ensure everything is correctly formatted and structured (including timestamps and parameters).
+* **Retry with exponential backoff:** If the initial attempt fails, we suggest retrying after a short delay using an exponentially increasing interval.
+* **Check the status page:** Visit our Status Page [link to status page] for any potential server-side issues impacting API connectivity.
+
+
+We're committed to providing seamless API integration. For further assistance, please provide the following details:
+
+* **Specific API call and timestamp:**  Could you share a sample of your API request (including any relevant parameters) along with when the error occurred?
+* **Error message or code:** If possible, please include any additional error messages or code snippets that may help us identify the specific issue.
+
+
+We're happy to continue working with you to resolve this. Feel free to reach out if you have further questions.
+
+Best regards,
+
+[Your Name]
+Customer Support Assistant
+
+Follow-up Email: N/A
+
+------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+email_text = """Subject: Resetting my password
+Hi Support Team,
+I am having trouble resetting my password. Can you help me with this issue?
+Thanks,
+abc
+""" 
+Topic: Account 
+
+Urgency: Medium
+
+Draft Reply: Subject: Re: Resetting my password
+
+Dear abc,
+
+We understand you're having trouble resetting your password.
+
+To reset your password, please visit our Sign In page and click "Forgot password". You'll then be prompted to enter the email address associated with your account. We'll send a secure link that expires in one hour.
+
+If you haven't received the email within this time frame, please check your spam folder or contact 
+us directly with your account email and approximate signup date.
+
+We're here to help!
+
+
+Sincerely,
+
+[Your Name]
+Customer Support Assistant
+
+Auto Reply Status: Email sent with draft: Subject: Re: Resetting my password
+
+Dear abc,
+
+We understand you're having trouble resetting your password.
+
+To reset your password, please visit our Sign In page and click "Forgot password". You'll then be prompted to enter the email address associated with your account. We'll send a secure link that expires in one hour.
+
+If you haven't received the email within this time frame, please check your spam folder or contact 
+us directly with your account email and approximate signup date.
+
+We're here to help!
+
+
+Sincerely,
+
+[Your Name]
+Customer Support Assistant
+
+Human Agent Status: N/A
+Follow-up Email: Subject: Checking In - Your Recent Inquiry
+
+Hi [Customer Name],
+
+I hope you're having a good day!
+
+Just wanted to follow up on your recent inquiry about [Briefly mention the customer's inquiry].    
+
+Please let me know if there’s anything else I can help with. If you’d like to connect with a human 
+agent, just reply to this email or call our support line at [Phone number].
+
+Thanks again!
+
+Best regards,
+[Your Name]
+Customer Support Assistant
+
